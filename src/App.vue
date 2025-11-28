@@ -38,6 +38,9 @@ onMounted(() => {
           <p class="text-base-content/70">
             Estimate project costs with precision
           </p>
+          <p class="text-sm text-base-content/50 mt-1">
+            Made by Keegan Kinyanjui
+          </p>
         </div>
         <button @click="toggleTheme" class="btn btn-circle btn-ghost">
           <svg
