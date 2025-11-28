@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed, watch } from "vue";
+import { ref, computed } from "vue";
 import CostChart from "./CostChart.vue";
 import type ToastNotification from "./ToastNotification.vue";
 
